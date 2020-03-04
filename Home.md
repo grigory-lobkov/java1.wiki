@@ -1,0 +1,1 @@
+[How to Install Java repository](https://github.com/grigory-lobkov/java1/wiki/How-to-Install-Java-repository-in-IntelliJ-IDEA)
